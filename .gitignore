@@ -1,0 +1,30 @@
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+
+# Build
+target/
+build/
+.gradle/
+*.jar
+*.war
+*.ear
+
+# Dependencies
+.classpath
+.project
+.settings/
+
+# Environment
+.env
+*.properties.local
+
+# OS
+.DS_Store
+Thumbs.db
